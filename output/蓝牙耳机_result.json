@@ -1,0 +1,267 @@
+{
+  "products": [
+    {
+      "id": "02a79de0d917",
+      "name": "OPPO 蓝牙耳机 蓝牙耳机 头戴式 Hi-Res音质",
+      "price": 149.34,
+      "original_price": 192.62,
+      "sales": 117971,
+      "shop_name": "OPPO天猫旗舰店",
+      "shop_rating": 4.7,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=02a79de0d917",
+      "keyword": "蓝牙耳机",
+      "value_score": 90.7,
+      "tags": [
+        "最佳性价比",
+        "最低价",
+        "销量冠军",
+        "淘宝最低价",
+        "大促折扣22%"
+      ]
+    },
+    {
+      "id": "71007f022011",
+      "name": "OPPO 蓝牙耳机 蓝牙耳机 骨传导 运动防水",
+      "price": 157.13,
+      "original_price": 195.82,
+      "sales": 72056,
+      "shop_name": "OPPO企业店铺",
+      "shop_rating": 4.8,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=71007f022011",
+      "keyword": "蓝牙耳机",
+      "value_score": 77.0,
+      "tags": []
+    },
+    {
+      "id": "4527b0a945b2",
+      "name": "小米 蓝牙耳机 蓝牙耳机 骨传导 运动防水",
+      "price": 170.7,
+      "original_price": 186.39,
+      "sales": 102486,
+      "shop_name": "小米品牌专卖店",
+      "shop_rating": 4.4,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=4527b0a945b2",
+      "keyword": "蓝牙耳机",
+      "value_score": 73.4,
+      "tags": []
+    },
+    {
+      "id": "5515a8f95eb3",
+      "name": "万魔 蓝牙耳机 蓝牙耳机 主动降噪 入耳式",
+      "price": 176.93,
+      "original_price": 234.9,
+      "sales": 46262,
+      "shop_name": "万魔企业店铺",
+      "shop_rating": 4.3,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=5515a8f95eb3",
+      "keyword": "蓝牙耳机",
+      "value_score": 59.1,
+      "tags": [
+        "大促折扣25%"
+      ]
+    },
+    {
+      "id": "e41b726ec854",
+      "name": "索尼 蓝牙耳机 蓝牙耳机 骨传导 运动防水",
+      "price": 179.83,
+      "original_price": 194.89,
+      "sales": 1748,
+      "shop_name": "索尼数码旗舰店",
+      "shop_rating": 4.8,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/e41b726ec854.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 48.9,
+      "tags": [
+        "最高评分",
+        "京东最低价"
+      ]
+    },
+    {
+      "id": "9c8c77452a08",
+      "name": "华为 蓝牙耳机 蓝牙耳机 主动降噪 入耳式",
+      "price": 181.05,
+      "original_price": 238.3,
+      "sales": 45084,
+      "shop_name": "华为数码旗舰店",
+      "shop_rating": 4.6,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/9c8c77452a08.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 58.2,
+      "tags": [
+        "大促折扣24%"
+      ]
+    },
+    {
+      "id": "61ef13a270b1",
+      "name": "华为 蓝牙耳机 蓝牙耳机 头戴式 Hi-Res音质",
+      "price": 183.09,
+      "original_price": 199.93,
+      "sales": 86357,
+      "shop_name": "华为品牌专卖店",
+      "shop_rating": 4.5,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=61ef13a270b1",
+      "keyword": "蓝牙耳机",
+      "value_score": 63.9,
+      "tags": []
+    },
+    {
+      "id": "726341ec399e",
+      "name": "小米 蓝牙耳机 蓝牙耳机 开放式 不入耳 舒适佩戴",
+      "price": 189.37,
+      "original_price": 206.47,
+      "sales": 97397,
+      "shop_name": "小米企业店铺",
+      "shop_rating": 4.7,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=726341ec399e",
+      "keyword": "蓝牙耳机",
+      "value_score": 64.0,
+      "tags": []
+    },
+    {
+      "id": "d90bc760f466",
+      "name": "JBL 蓝牙耳机 蓝牙耳机 开放式 不入耳 舒适佩戴",
+      "price": 191.58,
+      "original_price": 232.01,
+      "sales": 61919,
+      "shop_name": "JBL家电专营店",
+      "shop_rating": 4.6,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/d90bc760f466.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 55.6,
+      "tags": []
+    },
+    {
+      "id": "e83240eb02ce",
+      "name": "BOSE 蓝牙耳机 蓝牙耳机 头戴式 Hi-Res音质",
+      "price": 192.84,
+      "original_price": 216.28,
+      "sales": 11881,
+      "shop_name": "BOSE品牌直营店",
+      "shop_rating": 4.5,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=e83240eb02ce",
+      "keyword": "蓝牙耳机",
+      "value_score": 43.1,
+      "tags": []
+    },
+    {
+      "id": "c839c7d42ba9",
+      "name": "小米 蓝牙耳机 蓝牙耳机 半入耳 超长续航",
+      "price": 195.37,
+      "original_price": 260.07,
+      "sales": 102245,
+      "shop_name": "小米品牌专卖店",
+      "shop_rating": 4.8,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=c839c7d42ba9",
+      "keyword": "蓝牙耳机",
+      "value_score": 64.1,
+      "tags": [
+        "大促折扣25%"
+      ]
+    },
+    {
+      "id": "7768634873d0",
+      "name": "BOSE 蓝牙耳机 蓝牙耳机 主动降噪 入耳式",
+      "price": 198.39,
+      "original_price": 245.07,
+      "sales": 36924,
+      "shop_name": "BOSE家电专营店",
+      "shop_rating": 4.6,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/7768634873d0.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 46.9,
+      "tags": []
+    },
+    {
+      "id": "e1ea0add2ccc",
+      "name": "苹果 蓝牙耳机 蓝牙耳机 开放式 不入耳 舒适佩戴",
+      "price": 202.5,
+      "original_price": 246.26,
+      "sales": 78169,
+      "shop_name": "苹果数码旗舰店",
+      "shop_rating": 4.8,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/e1ea0add2ccc.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 54.5,
+      "tags": []
+    },
+    {
+      "id": "326986c7bb5d",
+      "name": "万魔 蓝牙耳机 蓝牙耳机 开放式 不入耳 舒适佩戴",
+      "price": 212.55,
+      "original_price": 229.41,
+      "sales": 33689,
+      "shop_name": "万魔官方旗舰店",
+      "shop_rating": 4.7,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/326986c7bb5d.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 38.1,
+      "tags": []
+    },
+    {
+      "id": "623a0d32547b",
+      "name": "索尼 蓝牙耳机 蓝牙耳机 游戏低延迟 电竞专用",
+      "price": 225.98,
+      "original_price": 276.57,
+      "sales": 53746,
+      "shop_name": "索尼京东自营",
+      "shop_rating": 4.7,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/623a0d32547b.html",
+      "keyword": "蓝牙耳机",
+      "value_score": 36.5,
+      "tags": []
+    }
+  ],
+  "stats": {
+    "min_price": 149.34,
+    "max_price": 225.98,
+    "avg_price": 187.11,
+    "count": 15
+  },
+  "recommendations": [
+    {
+      "product_id": "02a79de0d917",
+      "product_name": "OPPO 蓝牙耳机 蓝牙耳机 头戴式 Hi-Res音质",
+      "product_price": 149.34,
+      "reason": "综合性价比最高（评分 90.7），价格 ¥149.34，销量 117,971，店铺评分 4.7",
+      "type": "best_value"
+    },
+    {
+      "product_id": "71007f022011",
+      "product_name": "OPPO 蓝牙耳机 蓝牙耳机 骨传导 运动防水",
+      "product_price": 157.13,
+      "reason": "店铺评分最高 4.8，品质保障",
+      "type": "highest_rating"
+    }
+  ],
+  "keyword": "蓝牙耳机"
+}

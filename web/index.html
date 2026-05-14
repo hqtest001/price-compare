@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>电商比价助手 - 多平台商品价格采集与对比</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@300;400;500;700;900&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="app">
+        <header class="header">
+            <div class="header-inner">
+                <div class="logo">
+                    <div class="logo-icon">
+                        <svg width="28" height="28" viewBox="0 0 28 28" fill="none">
+                            <rect x="2" y="8" width="24" height="16" rx="3" stroke="currentColor" stroke-width="2"/>
+                            <path d="M8 8V6a6 6 0 0 1 12 0v2" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+                            <circle cx="14" cy="17" r="3" fill="currentColor"/>
+                        </svg>
+                    </div>
+                    <span class="logo-text">PriceHunter</span>
+                    <span class="logo-badge">BETA</span>
+                </div>
+                <nav class="nav-tabs">
+                    <button class="nav-tab active" data-tab="search" onclick="switchTab('search')">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><circle cx="7" cy="7" r="5" stroke="currentColor" stroke-width="1.5"/><path d="M11 11l3 3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                        搜索采集
+                    </button>
+                    <button class="nav-tab" data-tab="compare" onclick="switchTab('compare')">
+                        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><rect x="1" y="8" width="4" height="7" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="6" y="4" width="4" height="11" rx="1" stroke="currentColor" stroke-width="1.5"/><rect x="11" y="1" width="4" height="14" rx="1" stroke="currentColor" stroke-width="1.5"/></svg>
+                        对比分析
+                    </button>
+                </nav>
+            </div>
+        </header>
+
+        <main class="main">
+            <!-- 搜索采集页 -->
+            <section id="tab-search" class="tab-content active">
+                <div class="search-section">
+                    <div class="search-hero">
+                        <h1 class="search-title">多平台智能比价</h1>
+                        <p class="search-subtitle">一键采集京东 · 淘宝 · 拼多多商品数据，AI推荐最优选择</p>
+                    </div>
+                    <div class="search-box">
+                        <div class="search-input-wrap">
+                            <svg class="search-icon" width="20" height="20" viewBox="0 0 20 20" fill="none"><circle cx="9" cy="9" r="6.5" stroke="currentColor" stroke-width="1.5"/><path d="M14 14l4 4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/></svg>
+                            <input type="text" id="keyword-input" placeholder="输入商品关键词，如：机械键盘、iPhone、空气炸锅..." class="search-input" autocomplete="off">
+                            <button id="search-btn" class="search-btn" onclick="doSearch()">
+                                <span class="btn-text">开始采集</span>
+                                <span class="btn-loading" style="display:none">
+                                    <span class="spinner"></span> 采集中...
+                                </span>
+                            </button>
+                        </div>
+                        <div class="platform-selector">
+                            <span class="platform-label">采集平台：</span>
+                            <label class="platform-chip active" data-platform="jd">
+                                <input type="checkbox" checked value="jd">
+                                <span class="chip-dot" style="background:#e4393c"></span>
+                                京东
+                            </label>
+                            <label class="platform-chip active" data-platform="taobao">
+                                <input type="checkbox" checked value="taobao">
+                                <span class="chip-dot" style="background:#ff5000"></span>
+                                淘宝
+                            </label>
+                            <label class="platform-chip active" data-platform="pinduoduo">
+                                <input type="checkbox" checked value="pinduoduo">
+                                <span class="chip-dot" style="background:#e02e24"></span>
+                                拼多多
+                            </label>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="results-area" style="display:none">
+                    <div class="stats-row" id="stats-row"></div>
+
+                    <div class="recommendations" id="recommendations"></div>
+
+                    <div class="results-table-wrap">
+                        <div class="table-header">
+                            <h2 class="table-title">采集结果 <span class="table-count" id="result-count"></span></h2>
+                            <div class="table-actions">
+                                <button class="action-btn" onclick="switchTab('compare')">📊 查看对比分析</button>
+                            </div>
+                        </div>
+                        <div class="table-scroll">
+                            <table class="results-table" id="results-table">
+                                <thead>
+                                    <tr>
+                                        <th class="col-rank">#</th>
+                                        <th class="col-platform">平台</th>
+                                        <th class="col-name">商品名称</th>
+                                        <th class="col-price">价格</th>
+                                        <th class="col-original">原价</th>
+                                        <th class="col-sales">销量</th>
+                                        <th class="col-rating">店铺评分</th>
+                                        <th class="col-score">性价比</th>
+                                        <th class="col-tags">标签</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="results-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="empty-state" class="empty-state">
+                    <div class="empty-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                            <circle cx="32" cy="32" r="28" stroke="#2a2a4a" stroke-width="2" stroke-dasharray="4 4"/>
+                            <circle cx="28" cy="28" r="10" stroke="#3a3a5a" stroke-width="2"/>
+                            <path d="M36 36l12 12" stroke="#3a3a5a" stroke-width="2" stroke-linecap="round"/>
+                        </svg>
+                    </div>
+                    <h3>输入关键词开始比价</h3>
+                    <p>支持搜索机械键盘、iPhone、空气炸锅、蓝牙耳机、笔记本电脑等商品</p>
+                    <button class="demo-btn" onclick="loadDemo()">📋 加载示例数据（机械键盘）</button>
+                </div>
+            </section>
+
+            <!-- 对比分析页 -->
+            <section id="tab-compare" class="tab-content">
+                <div id="compare-empty" class="empty-state">
+                    <div class="empty-icon">
+                        <svg width="64" height="64" viewBox="0 0 64 64" fill="none">
+                            <rect x="8" y="24" width="12" height="28" rx="2" stroke="#2a2a4a" stroke-width="2"/>
+                            <rect x="26" y="12" width="12" height="40" rx="2" stroke="#2a2a4a" stroke-width="2"/>
+                            <rect x="44" y="18" width="12" height="34" rx="2" stroke="#2a2a4a" stroke-width="2"/>
+                        </svg>
+                    </div>
+                    <h3>暂无对比数据</h3>
+                    <p>请先在搜索采集页搜索商品，再查看对比分析</p>
+                    <button class="demo-btn" onclick="loadDemo();switchTab('compare')">📋 加载示例数据并查看对比</button>
+                </div>
+
+                <div id="compare-content" style="display:none">
+                    <div class="compare-header">
+                        <h2 class="compare-title">对比分析 <span class="compare-keyword" id="compare-keyword"></span></h2>
+                    </div>
+
+                    <div class="charts-row">
+                        <div class="chart-card">
+                            <h3 class="chart-title">各平台价格分布</h3>
+                            <div class="chart-wrap">
+                                <canvas id="priceChart"></canvas>
+                            </div>
+                        </div>
+                        <div class="chart-card">
+                            <h3 class="chart-title">Top5 综合评分雷达图</h3>
+                            <div class="chart-wrap">
+                                <canvas id="radarChart"></canvas>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="chart-card full-width">
+                        <h3 class="chart-title">各平台均价对比</h3>
+                        <div class="chart-wrap">
+                            <canvas id="avgPriceChart"></canvas>
+                        </div>
+                    </div>
+
+                    <div class="compare-table-section">
+                        <h3 class="compare-section-title">商品横向对比</h3>
+                        <div class="table-scroll">
+                            <table class="compare-table" id="compare-table">
+                                <thead id="compare-thead"></thead>
+                                <tbody id="compare-tbody"></tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <p>PriceHunter 电商比价助手 · 数据仅供参考 · 支持京东/淘宝/拼多多多平台采集</p>
+        </footer>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

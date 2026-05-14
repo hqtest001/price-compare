@@ -1,0 +1,319 @@
+{
+  "products": [
+    {
+      "id": "c6ebc744ec8e",
+      "name": "黑峡谷 机械键盘 机械键盘 静音轴 便携紧凑 68键",
+      "price": 184.18,
+      "original_price": 246.59,
+      "sales": 146425,
+      "shop_name": "黑峡谷百亿补贴店",
+      "shop_rating": 4.6,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=c6ebc744ec8e",
+      "keyword": "机械键盘",
+      "value_score": 85.8,
+      "tags": [
+        "最佳性价比",
+        "最低价",
+        "拼多多最低价",
+        "大促折扣25%"
+      ]
+    },
+    {
+      "id": "9f34283571eb",
+      "name": "腹灵 机械键盘 机械键盘 银轴 PBT键帽 全键无冲",
+      "price": 200.77,
+      "original_price": 232.27,
+      "sales": 176144,
+      "shop_name": "腹灵正品保障店",
+      "shop_rating": 4.5,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=9f34283571eb",
+      "keyword": "机械键盘",
+      "value_score": 83.8,
+      "tags": []
+    },
+    {
+      "id": "f958a639e13a",
+      "name": "杜伽 机械键盘 机械键盘 矮轴 超薄机身 多设备切换",
+      "price": 204.89,
+      "original_price": 272.65,
+      "sales": 120617,
+      "shop_name": "杜伽百亿补贴店",
+      "shop_rating": 4.7,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=f958a639e13a",
+      "keyword": "机械键盘",
+      "value_score": 76.7,
+      "tags": [
+        "大促折扣25%"
+      ]
+    },
+    {
+      "id": "0d0b9380b153",
+      "name": "IKBC 机械键盘 机械键盘 静音轴 便携紧凑 68键",
+      "price": 217.62,
+      "original_price": 285.91,
+      "sales": 178991,
+      "shop_name": "IKBC正品保障店",
+      "shop_rating": 4.2,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=0d0b9380b153",
+      "keyword": "机械键盘",
+      "value_score": 79.1,
+      "tags": [
+        "销量冠军",
+        "大促折扣24%"
+      ]
+    },
+    {
+      "id": "f4f476991c0f",
+      "name": "达尔优 机械键盘 机械键盘 银轴 PBT键帽 全键无冲",
+      "price": 228.26,
+      "original_price": 254.05,
+      "sales": 114364,
+      "shop_name": "达尔优正品保障店",
+      "shop_rating": 4.4,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=f4f476991c0f",
+      "keyword": "机械键盘",
+      "value_score": 66.3,
+      "tags": []
+    },
+    {
+      "id": "3c2cea132623",
+      "name": "达尔优 机械键盘 机械键盘 静音轴 便携紧凑 68键",
+      "price": 234.86,
+      "original_price": 258.63,
+      "sales": 11447,
+      "shop_name": "达尔优万人团店",
+      "shop_rating": 4.7,
+      "platform": "pinduoduo",
+      "platform_name": "拼多多",
+      "url": "https://mobile.yangkeduo.com/goods.html?goods_id=3c2cea132623",
+      "keyword": "机械键盘",
+      "value_score": 50.8,
+      "tags": []
+    },
+    {
+      "id": "a6a038d49aa2",
+      "name": "杜伽 机械键盘 机械键盘 茶轴 无线双模 全键热插拔",
+      "price": 249.82,
+      "original_price": 285.97,
+      "sales": 72959,
+      "shop_name": "杜伽品牌直营店",
+      "shop_rating": 4.5,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=a6a038d49aa2",
+      "keyword": "机械键盘",
+      "value_score": 55.0,
+      "tags": [
+        "淘宝最低价"
+      ]
+    },
+    {
+      "id": "f24bf069f81d",
+      "name": "雷蛇 机械键盘 机械键盘 茶轴 无线双模 全键热插拔",
+      "price": 255.69,
+      "original_price": 305.87,
+      "sales": 85468,
+      "shop_name": "雷蛇品牌专卖店",
+      "shop_rating": 4.9,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=f24bf069f81d",
+      "keyword": "机械键盘",
+      "value_score": 57.5,
+      "tags": []
+    },
+    {
+      "id": "5a00ed5dffd1",
+      "name": "罗技 机械键盘 机械键盘 矮轴 超薄机身 多设备切换",
+      "price": 262.95,
+      "original_price": 330.13,
+      "sales": 144036,
+      "shop_name": "罗技品牌专卖店",
+      "shop_rating": 4.5,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=5a00ed5dffd1",
+      "keyword": "机械键盘",
+      "value_score": 62.5,
+      "tags": [
+        "大促折扣20%"
+      ]
+    },
+    {
+      "id": "4d7af0c78bb6",
+      "name": "腹灵 机械键盘 机械键盘 静音轴 便携紧凑 68键",
+      "price": 270.63,
+      "original_price": 337.71,
+      "sales": 7928,
+      "shop_name": "腹灵授权专营店",
+      "shop_rating": 4.6,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/4d7af0c78bb6.html",
+      "keyword": "机械键盘",
+      "value_score": 40.9,
+      "tags": [
+        "京东最低价"
+      ]
+    },
+    {
+      "id": "80eb5238be21",
+      "name": "罗技 机械键盘 机械键盘 复古圆键帽 蓝牙5.0 办公首选",
+      "price": 280.73,
+      "original_price": 321.1,
+      "sales": 50707,
+      "shop_name": "罗技授权专营店",
+      "shop_rating": 4.8,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/80eb5238be21.html",
+      "keyword": "机械键盘",
+      "value_score": 44.6,
+      "tags": []
+    },
+    {
+      "id": "5206c77ad2e5",
+      "name": "樱桃 机械键盘 机械键盘 光轴 游戏电竞 104键",
+      "price": 284.1,
+      "original_price": 326.95,
+      "sales": 17313,
+      "shop_name": "樱桃京东自营",
+      "shop_rating": 4.7,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/5206c77ad2e5.html",
+      "keyword": "机械键盘",
+      "value_score": 38.3,
+      "tags": []
+    },
+    {
+      "id": "f07cae52b2e3",
+      "name": "樱桃 机械键盘 机械键盘 红轴 Gasket结构 三模连接",
+      "price": 284.47,
+      "original_price": 361.73,
+      "sales": 49705,
+      "shop_name": "樱桃京东自营",
+      "shop_rating": 4.8,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/f07cae52b2e3.html",
+      "keyword": "机械键盘",
+      "value_score": 44.3,
+      "tags": [
+        "大促折扣21%"
+      ]
+    },
+    {
+      "id": "55abe928b4d6",
+      "name": "杜伽 机械键盘 机械键盘 银轴 PBT键帽 全键无冲",
+      "price": 285.03,
+      "original_price": 315.88,
+      "sales": 138520,
+      "shop_name": "杜伽淘宝金牌店",
+      "shop_rating": 4.9,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=55abe928b4d6",
+      "keyword": "机械键盘",
+      "value_score": 56.4,
+      "tags": [
+        "最高评分"
+      ]
+    },
+    {
+      "id": "8d15e973e26b",
+      "name": "阿米洛 机械键盘 机械键盘 矮轴 超薄机身 多设备切换",
+      "price": 285.7,
+      "original_price": 318.97,
+      "sales": 98191,
+      "shop_name": "阿米洛企业店铺",
+      "shop_rating": 4.8,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=8d15e973e26b",
+      "keyword": "机械键盘",
+      "value_score": 49.9,
+      "tags": []
+    },
+    {
+      "id": "0c9060846a9d",
+      "name": "雷蛇 机械键盘 机械键盘 青轴 RGB背光 87键",
+      "price": 300.05,
+      "original_price": 330.45,
+      "sales": 36322,
+      "shop_name": "雷蛇企业店铺",
+      "shop_rating": 4.7,
+      "platform": "taobao",
+      "platform_name": "淘宝",
+      "url": "https://detail.tmall.com/item.htm?id=0c9060846a9d",
+      "keyword": "机械键盘",
+      "value_score": 36.2,
+      "tags": []
+    },
+    {
+      "id": "4b177679b475",
+      "name": "杜伽 机械键盘 机械键盘 茶轴 无线双模 全键热插拔",
+      "price": 303.25,
+      "original_price": 396.73,
+      "sales": 45307,
+      "shop_name": "杜伽家电专营店",
+      "shop_rating": 4.5,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/4b177679b475.html",
+      "keyword": "机械键盘",
+      "value_score": 37.1,
+      "tags": [
+        "大促折扣24%"
+      ]
+    },
+    {
+      "id": "9bddfb95a87c",
+      "name": "Keychron 机械键盘 机械键盘 青轴 RGB背光 87键",
+      "price": 327.57,
+      "original_price": 392.37,
+      "sales": 43268,
+      "shop_name": "Keychron京东自营",
+      "shop_rating": 4.7,
+      "platform": "jd",
+      "platform_name": "京东",
+      "url": "https://item.jd.com/9bddfb95a87c.html",
+      "keyword": "机械键盘",
+      "value_score": 30.3,
+      "tags": []
+    }
+  ],
+  "stats": {
+    "min_price": 184.18,
+    "max_price": 327.57,
+    "avg_price": 258.92,
+    "count": 18
+  },
+  "recommendations": [
+    {
+      "product_id": "c6ebc744ec8e",
+      "product_name": "黑峡谷 机械键盘 机械键盘 静音轴 便携紧凑 68键",
+      "product_price": 184.18,
+      "reason": "综合性价比最高（评分 85.8），价格 ¥184.18，销量 146,425，店铺评分 4.6",
+      "type": "best_value"
+    },
+    {
+      "product_id": "f24bf069f81d",
+      "product_name": "雷蛇 机械键盘 机械键盘 茶轴 无线双模 全键热插拔",
+      "product_price": 255.69,
+      "reason": "店铺评分最高 4.9，品质保障",
+      "type": "highest_rating"
+    }
+  ],
+  "keyword": "机械键盘"
+}
